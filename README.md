@@ -258,29 +258,6 @@ Used as an additional tree-based machine learning model for attack classificatio
 
 ---
 
-# 📈 Model Evaluation
-
-The models are evaluated using:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-- Classification Report
-
-Example evaluation structure:
-
-| Model | Accuracy | Precision | Recall | F1-Score |
-|---|---:|---:|---:|---:|
-| Logistic Regression | TBD | TBD | TBD | TBD |
-| Random Forest | TBD | TBD | TBD | TBD |
-| XGBoost | TBD | TBD | TBD | TBD |
-
-> Final values will be added after model training and evaluation.
-
----
-
 # 🧹 Data Preprocessing
 
 The preprocessing pipeline includes:
